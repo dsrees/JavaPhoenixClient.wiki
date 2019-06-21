@@ -9,7 +9,7 @@ fun connectToChatRoom() {
 
     // Create the Socket
     val params = hashMapOf("token" to "abc123")
-    val socket = Socket("http://localhost:4000/socket/websocket", params)
+    val socket = Socket("http://localhost:4000/socket", params)
 
     // Listen to events on the Socket
     socket.onOpen { addTextToView("Socket Opened") }
