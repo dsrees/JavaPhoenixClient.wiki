@@ -1,5 +1,5 @@
 ## About
-JavaPhoenixClient is a JVM port of the [phoenix.js](https://github.com/phoenixframework/phoenix/blob/master/assets/js/phoenix.js) client. The goal is to have as close as the same behavior across platforms, regardless of which client you are using. There is a similar project built for iOS platforms at [SwiftPhoenixClient](https://github.com/davidstump/SwiftPhoenixClient)
+JavaPhoenixClient is a JVM port of the [phoenix.js](https://github.com/phoenixframework/phoenix/blob/master/assets/js/phoenix.js) client written in Kotlin. The goal is to have as close to the same behavior across platforms, regardless of which client you are using. There is a similar project built for iOS platforms at [SwiftPhoenixClient](https://github.com/davidstump/SwiftPhoenixClient)
 
 ## Installation
 
